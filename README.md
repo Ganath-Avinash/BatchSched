@@ -4,6 +4,8 @@
 
 A browser simulator that compares three ways to schedule jobs that have a size and a deadline. Course project for Design and Analysis of Algorithms (23CSE211).
 
+**[Try it live](https://ganath-avinash.github.io/BatchSched/)** (sign-in needed)
+
 ## The three rules
 
 | Rule | Picks first | Good at | Weak at |
